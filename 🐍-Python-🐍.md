@@ -5,7 +5,7 @@
 * String Operations
 * Functions
 
-# **Syntax and Semantics**
+## **Syntax and Semantics**
 
 * No semi-colons needed for language.
 * Indentation is very important and also makes code look real nice. 🥰 
