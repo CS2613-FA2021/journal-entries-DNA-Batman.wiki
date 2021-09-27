@@ -1,3 +1,10 @@
+# Introduction
+* Syntax and Semantics
+* Variables
+* Assignment Statements
+* String Operations
+* Functions
+
 # **Syntax and Semantics**
 
 * No semi-colons needed for language.
