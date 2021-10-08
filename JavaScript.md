@@ -26,6 +26,7 @@ This would give the output.
 
 * Variable names or Identifiers can start with a letter, underscore or a dollar sign. It can not start with a number
 * Commenting works the same as Java
+* String concatenation works identical to python.
 
 ## Functions
 
