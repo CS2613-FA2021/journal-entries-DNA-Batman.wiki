@@ -7,7 +7,7 @@
 * JavaScript uses keywords _var_, _let_ and _const_ to declare their variables.
 * We do not need to declare the datatype of the variable.
 * **_var_** is used to create variables and is function scoped. Example provided
-> ```
+> ```js
 > console.log(num)
 > var num = 7
 > console.log(num)
@@ -16,7 +16,7 @@ This would give the output.
 > undefined
 > 7
 * _**let**_ is also used to create variables and is block scoped ( Cannot be accessed outside a block).
-> ```
+> ```js
 > console.log(num)
 > var num = 7
 > console.log(num)
@@ -30,7 +30,7 @@ This would give the output.
 ## Functions
 
 * Printing statement to receive statement
-```
+```js
 prompt("How are you?")
 ```
 * while, do while and for loops follow the same syntax as Java
@@ -38,14 +38,14 @@ prompt("How are you?")
 
 * Defining a Function (User Defined Functions)
  Syntax
-```
+```js
 const function_name = function(parameters if any){
     //function stuff
     return value; //if needed 
 };
 ```
 OR
-```
+```js
 function function_name (parameters if any){
    //function stuff
    return value; //if needed
