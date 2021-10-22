@@ -4,7 +4,11 @@
 * Objects
 * Classes
 * Anonymous Functions
+* Sets
+* Maps
+* Data Structures & Libraries
 * Under the Hood
+
 
 (Week 1)
 ## Syntax & Semantics
