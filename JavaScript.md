@@ -127,8 +127,53 @@ Syntax using Arrow functions
 ```js
 let add = (a,b) => a + b;
 ```
+(week 3)
+## Sets
+Sets in JavaScript is a collection of unique values which means every value occurs only once in a Set.
+
+Syntax for creating sets
+```js
+const words = new Set(["bat", "man", "bruce"]);
+ 
+OR
+
+const words = new Set();
+words.add("bat");
+words.add("man");
+words.add("bruce");
+
+```
+
+## Maps
+A Map holds key-value where the keys can be of any datatypes. A Map will remember the original insertion order of the keys. 
+
+Syntax on creating and adding maps with additional functions
+```js
+const superheroes = new Map([
+   ["Flash", 7],
+   ["Spider-man", 11],
+   ["Batman", 21]
+]);
+
+
+superheroes.get("Flash");   //this would return the key - 7
+
+superheroes.size;
+
+superheroes.delete("Spider-man");  // this would delete the element Spider-man
+
+superheroes.clear();   
+```
+
+## Data Structures & Libraries 📚 
+Variables in JavaScript aren't directly associated with any certain datatype. These values can also then be re-assigned to values of any datatypes. 
+
+
+
 
  ## Under the Hood
-It is often said that if a person understands objects in JavaScript, you understand JavaScript.
+* It is often said that if a person understands objects in JavaScript, you understand JavaScript.
 
-Using the Object literal method for creating an object improves readability, simplicity and execution speed.
+* Using the Object literal method for creating an object improves readability, simplicity and execution speed.
+
+* BigInt type is a numeric primitive in JavaScript that can represent integers with arbitrary precision. With this, we can store and work on large integers. 
