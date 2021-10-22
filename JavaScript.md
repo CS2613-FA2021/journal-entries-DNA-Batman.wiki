@@ -167,9 +167,19 @@ superheroes.clear();
 
 ## Data Structures & Libraries 📚 
 Variables in JavaScript aren't directly associated with any certain datatype. These values can also then be re-assigned to values of any datatypes. 
+The set of types in JavaScript consists of primitive values and objects
+1. **Primitive Values**
+> * Boolean type
+> * Null type
+> * Undefined type
+> * Number type
+> * BigInt type
+> * String type
+> * Symbol type
+2. **Objects**
+> * An object is a value in memory.
 
-
-
+JSON (**J**ava**S**cript **O**bject **N**otation) is a data-interchange format. It is derived from JavaScript, but is used by many other programming languages as well. 
 
  ## Under the Hood
 * It is often said that if a person understands objects in JavaScript, you understand JavaScript.
