@@ -185,6 +185,10 @@ The set of types in JavaScript consists of primitive values and objects
 
 JSON (**J**ava**S**cript **O**bject **N**otation) is a data-interchange format. It is derived from JavaScript, but is used by many other programming languages as well. 
 
+(week 4)
+## Supported Paradigms
+* JavaScript supports the ability to define 
+
  ## Under the Hood
 * It is often said that if a person understands objects in JavaScript, you understand JavaScript.
 
