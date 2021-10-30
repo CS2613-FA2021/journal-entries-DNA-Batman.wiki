@@ -187,7 +187,15 @@ JSON (**J**ava**S**cript **O**bject **N**otation) is a data-interchange format. 
 
 (week 4)
 ## Supported Paradigms
-* JavaScript supports the ability to define 
+* JavaScript is also a multiple paradigm programming language. 
+
+* JavaScript supports the ability to define functions with closures and lambdas. 
+
+* JavaScript can implement both procedural and object-oriented programming which allows the program to be broken down into multiple functions which is executed step by step. 
+
+* Functional Programming in JavaScript is declarative and not imperative.
+
+* Procedural Programming on the other hand in JavaScript makes use of a structured approach for coding the program.
 
  ## Under the Hood
 * It is often said that if a person understands objects in JavaScript, you understand JavaScript.
@@ -195,3 +203,8 @@ JSON (**J**ava**S**cript **O**bject **N**otation) is a data-interchange format. 
 * Using the Object literal method for creating an object improves readability, simplicity and execution speed.
 
 * BigInt type is a numeric primitive in JavaScript that can represent integers with arbitrary precision. With this, we can store and work on large integers. 
+
+* Byte code can't be understood by all computers. It would need middleware like JavaScript Engine to interpret it to a machine-readable language.
+
+* JavaScript doesn't only have interpreters but also has compilers.
+
