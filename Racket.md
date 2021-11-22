@@ -106,15 +106,15 @@ This is a very abstract programming type as we basically create a new language a
 
 ## Under the Hood
 
-We can not print statements or variables in Racket. Using a function or a variable will output the statement or return type. 
+* We can not print statements or variables in Racket. Using a function or a variable will output the statement or return type. 
 
-Racket supports Garbage collections and allows explicit memory allocation.
+* Racket supports Garbage collections and allows explicit memory allocation.
 
-Macros have a very important part in Racket as they make the transformations for compiler-style easier for the users. 
+* Macros have a very important part in Racket as they make the transformations for compiler-style easier for the users. 
 
-With the start of every Racket file, it would start with the `#lang ...` where ... would be the language needed for the program the code is written for. The language of a program can be set once during the entirety of the code in the file.
+* With the start of every Racket file, it would start with the `#lang ...` where ... would be the language needed for the program the code is written for. The language of a program can be set once during the entirety of the code in the file.
 
-Racket is a compiler language. A compiler language means that the code is converted to machine language which means it is converted to a language readable by the computer. 
+* Racket is a compiler language. A compiler language means that the code is converted to machine language which means it is converted to a language readable by the computer. 
  
 
  
