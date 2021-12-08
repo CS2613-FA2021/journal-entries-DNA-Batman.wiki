@@ -49,7 +49,7 @@ pie(pchart);
 
 ## Data Structures & Libraries
 
-MATrix LABoratory or commonly known as MATLAB is a proprietary multi-paradigm program language and a numeric computing environment. MATLAB has a good variety of data structures especially with arrays and matrices. We also use vectors and structures which is a unique concept in my opinion to learn about.
+MATrix LABoratory or commonly known as MATLAB is a proprietary multi-paradigm program language and a numeric computing environment. Matlab has a good variety of data structures especially with arrays and matrices. We also use vectors and structures which is a unique concept in my opinion to learn about.
 
 ### Matrices
 Matlab mostly uses Matrices (we can see how popular it is by the name MATLAB itself). A matrix is a 2-D array where the elements are arranged in rows and columns. Other programming languages work with numbers one at a time mostly but MATLAB is designed to operate normally with matrices and arrays
