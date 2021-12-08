@@ -5,3 +5,5 @@
 ## [JavaScript](https://github.com/CS2613-FA2021/journal-entries-DNA-Batman/wiki/JavaScript)
 
 ## [Racket](https://github.com/CS2613-FA2021/journal-entries-DNA-Batman/wiki/Racket)
+
+## [Matlab](https://github.com/CS2613-FA2021/journal-entries-DNA-Batman/wiki/Matlab)
