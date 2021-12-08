@@ -68,16 +68,21 @@ A vector is a one-dimensional array of number. MATLAB vectors uses linear algebr
 1. Row Vectors
 2. Column Vectors
 
-
-length - to give the length of an array
-isempty - determines if an array is empty
-sortrows - sorts rows of a matrix/table
-join - combines strings
-convertCharsToStrings - converts character arrays to string arrays
-contains - determines if a pattern is in a string
-
 ### Libraries
-Matlab on its own has a large amount of libraries 
+Matlab on its own has a large amount of libraries which are called Add-On Toolboxes such as
+* Statistics & Machine Learning Tollbox
+* Curve Fitting Toolbox
+* Control System Toolbox
+* Signal Processing Toolbox
+* Mapping Toolbox
+* System Identification Toolbox
+* Deep Learning Toolbox
+* DSP System Toolbox
+
+Other MATLAB libraries are
+* Seawater Library for Python
+* matlab-spec
+* language-matlab-octave
 
 ## Supported Paradigms
 
