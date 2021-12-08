@@ -69,6 +69,8 @@ A vector is a one-dimensional array of number. MATLAB vectors uses linear algebr
 2. Column Vectors
 
 ### Libraries
+A block library is a collection of blocks that we can use from the built-in Simulink libraries. We can also make our own custom libraries for instances of blocks that we make.
+
 Matlab on its own has a large amount of libraries which are called Add-On Toolboxes such as
 * Statistics & Machine Learning Tollbox
 * Curve Fitting Toolbox
